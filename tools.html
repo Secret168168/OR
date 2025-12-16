@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>นำเสนอ: เครื่องมือแสดงข้อมูล</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <div class="brand">
+        <div class="brand__mark">DV</div>
+        <div class="brand__text">
+          <div class="brand__title">Data Visualization</div>
+          <div class="brand__sub">หน้า 2: เครื่องมือแสดงข้อมูล</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="nav__link" href="index.html">1) Tableau</a>
+        <a class="nav__link active" href="tools.html">2) เครื่องมือแสดงข้อมูล</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero--compact">
+      <div class="container hero__grid">
+        <div>
+
+          <h1 class="h1">เครื่องมือแสดงข้อมูล (Data Visualization Tools)</h1>
+          <p class="lead">
+            การเลือกเครื่องมือควรพิจารณาจากกลุ่มผู้ใช้งาน ลักษณะข้อมูล ระดับความโต้ตอบ และทรัพยากรที่มี
+          </p>
+          <div class="hero__actions">
+            <button class="btn" data-scroll="#section-compare">ดูตารางเปรียบเทียบ</button>
+            <button class="btn btn--ghost" data-scroll="#section-pick">แนวทางเลือกเครื่องมือ</button>
+            <button class="btn btn--ghost" data-open-modal>สรุปเนื้อหา 30 วินาที</button>
+          </div>
+        </div>
+
+        <div class="hero__card">
+          <div class="card card--glass">
+            <h3 class="card__title">หมวดเครื่องมือที่ใช้บ่อย</h3>
+            <div class="pillgrid">
+              <span class="pill">BI Tools</span>
+              <span class="pill">Spreadsheet</span>
+              <span class="pill">Programming</span>
+              <span class="pill">Web Charts</span>
+              <span class="pill">No-code</span>
+              <span class="pill">Reporting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="section-compare">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">ตารางเปรียบเทียบเครื่องมือ</h2>
+        </div>
+
+        <div class="tablewrap">
+          <table class="table" id="toolsTable">
+            <thead>
+              <tr>
+                <th>เครื่องมือ</th>
+                <th>เหมาะกับ</th>
+                <th>จุดเด่น</th>
+                <th>ข้อควรระวัง</th>
+                <th>หมวด</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-cat="bi">
+                <td><strong>Tableau</strong></td>
+                <td>Dashboard/Insight เชิงธุรกิจ</td>
+                <td>โต้ตอบดี เล่าเรื่องข้อมูลง่าย</td>
+                <td>ต้องเตรียมข้อมูลดี + เรื่องไลเซนส์</td>
+                <td><span class="tag">BI</span></td>
+              </tr>
+              <tr data-cat="bi">
+                <td><strong>Power BI</strong></td>
+                <td>รายงานองค์กร/เชื่อมระบบ Microsoft</td>
+                <td>เหมาะกับองค์กร ใช้ร่วมกับ Excel/365 ดี</td>
+                <td>ต้องเรียนรู้ Model/DAX บางส่วน</td>
+                <td><span class="tag">BI</span></td>
+              </tr>
+              <tr data-cat="sheet">
+                <td><strong>Excel / Google Sheets</strong></td>
+                <td>งานสรุปเร็ว, ตาราง, กราฟพื้นฐาน</td>
+                <td>เข้าถึงง่าย ทำได้ไว</td>
+                <td>ข้อมูลใหญ่/ซับซ้อนมากอาจจัดการยาก</td>
+                <td><span class="tag">Spreadsheet</span></td>
+              </tr>
+              <tr data-cat="code">
+                <td><strong>Python (Matplotlib/Plotly)</strong></td>
+                <td>งานวิเคราะห์ลึก/ทำซ้ำอัตโนมัติ</td>
+                <td>ยืดหยุ่นสูง ทำ pipeline ได้</td>
+                <td>ต้องเขียนโค้ดและจัดการสภาพแวดล้อม</td>
+                <td><span class="tag">Programming</span></td>
+              </tr>
+              <tr data-cat="web">
+                <td><strong>Chart.js / D3.js</strong></td>
+                <td>กราฟบนเว็บ/หน้าเว็บรายงาน</td>
+                <td>สวย ปรับแต่งได้มาก</td>
+                <td>ต้องรู้ HTML/CSS/JS และการออกแบบ UX</td>
+                <td><span class="tag">Web Chart</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="section-pick">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">แนวทางเลือกเครื่องมือ (Framework 4 ข้อ)</h2>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card">
+            <h3 class="card__title">1) ผู้ชม (Audience)</h3>
+            <p class="card__text">พิจารณาว่าผู้ใช้งานต้องการภาพรวม หรือการวิเคราะห์เชิงลึก</p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">2) ลักษณะข้อมูล</h3>
+            <p class="card__text">ปริมาณข้อมูล ความสะอาดของข้อมูล และจำนวนแหล่งข้อมูลที่เกี่ยวข้อง</p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">3) ความโต้ตอบ (Interactivity)</h3>
+            <p class="card__text">จำเป็นต้องมี Filter, Drill-down หรือ Dashboard รวมหลายมุมมองหรือไม่</p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">4) เวลาและทรัพยากร</h3>
+            <p class="card__text">คำนึงถึงเวลา ทักษะของทีม และงบประมาณสำหรับเครื่องมือ</p>
+          </div>
+        </div>
+
+        <div class="footerline">
+          <a class="link" href="index.html">← กลับไปหน้า Tableau</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true">
+      <div class="modal__header">
+        <h3 class="modal__title">สรุปเนื้อหา (30 วินาที)</h3>
+        <button class="iconbtn" data-close-modal>✕</button>
+      </div>
+      <div class="modal__content">
+        <p>
+          เครื่องมือแสดงข้อมูล (Data Visualization Tools) คือเครื่องมือที่ใช้แปลงข้อมูลดิบให้เป็นกราฟ ตาราง
+          หรือ Dashboard เพื่อช่วยให้ผู้ใช้งานเข้าใจข้อมูลได้ง่ายขึ้น และสนับสนุนการตัดสินใจได้มีประสิทธิภาพมากขึ้น
+        </p>
+        <p>
+          การเลือกเครื่องมือที่เหมาะสมควรพิจารณาจากกลุ่มผู้ใช้งาน ลักษณะและขนาดของข้อมูล ระดับความโต้ตอบที่ต้องการ
+          รวมถึงทรัพยากร เช่น เวลา ทักษะ และงบประมาณ
+        </p>
+        <div class="modal__actions">
+          <button class="btn" data-close-modal>เข้าใจแล้ว</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
